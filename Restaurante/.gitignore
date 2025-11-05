@@ -1,0 +1,92 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+bin/
+obj/
+Debug/
+Release/
+*.nupkg
+packages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+*.dbmdl
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# ASP.NET Core specific
+secrets.json
+appsettings.*.json
+Properties/launchSettings.json
+
+# Entity Framework
+Migrations/
+
+# Coverage and test results
+*.coverage
+*.coveragexml
+*.testresults
+TestResult.xml
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Environment files
+.env
+.env.*
+
+# Optional local databases
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+*.ncrunch*
+*.dotCover
+
+# Backup & temporary files
+*.bak
+*.tmp
+*.temp
+
+# Publish outputs
+publish/
+*.Publish.xml
+
